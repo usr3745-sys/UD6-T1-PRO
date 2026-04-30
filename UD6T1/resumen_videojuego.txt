@@ -1,0 +1,4 @@
+Total videojuegos: 5
+Total horas: 287.0
+Media horas: 57.4
+Más jugado: Minecraft
